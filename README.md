@@ -43,3 +43,5 @@ A good story gives the interviewer a decision to ask about. Pick an event where 
 Underline every “we.” Keep it where the team deserves credit. Add one sentence beginning with “I” for a decision you personally made. Remove any number you cannot explain. When you lack a metric, describe an observable result and say what you still need to measure.
 
 The library story is fictional. Use your own experiences and leave out confidential details.
+
+Ready to rehearse? Try a [five-minute mock interview](https://github.com/piripiriai/piripiri-ai/wiki/Mock-interview) or choose another exercise from the [PiriPiri AI](https://piripiriai.com/) [practice library](https://piripiriai.github.io/).
